@@ -1,0 +1,41 @@
+# --- Android Studio & IntelliJ ---
+.idea/
+*.iml
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+.navigation/
+
+# --- Kotlin & Java ---
+*.class
+*.kt.gui
+*.kt.bak
+/bin/
+/gen/
+/out/
+
+# --- Log Dosyaları ---
+*.log
+
+# --- Mac & Windows Gereksizleri ---
+.DS_Store
+Thumbs.db
+
+# --- Firebase & Google Services (Güvenlik için Önemli) ---
+# Eğer API anahtarlarını gizli tutmak istiyorsan bunları açabilirsin
+google-services.json
+*.jks
+*.keystore
+
+# --- Ekran Görüntüleri ---
+*.png
+*.jpg
+*.jpeg
+# (Eğer tasarım dosyalarını veya ekran görüntülerini atmak istiyorsan yukarıdaki 3 satırı silebilirsin)
+
+# --- AS & Gradle Cache ---
+.kotlin/
+.vscode/
